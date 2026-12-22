@@ -36,7 +36,7 @@ Nano Banana 3 Pro is Nano Banana 3 Pro with higher fidelity detail and prompt ad
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-21
+- Last updated: 2026-12-22
 - apimart.ai/model/nano-banana-3-pro
 
 ## Browse by Category
